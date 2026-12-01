@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/solozou/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/solozou/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4 KB checkers engine in pure Python (standard library only): negamax with alpha-beta search, a transposition table, killer/history move ordering and capture-only quiescence, playing 8x8 English draughts through the make.fun env. It searches to a fixed node budget per move and models the 40-ply no-capture draw rule, so every game replays deterministically.
+A 4 KB English draughts engine in pure Python 3.13 stdlib: negamax with alpha-beta, fixed node budget, transposition table, killer/history ordering, capture quiescence, and a 40-ply draw model.
 
 ## Run it
 
